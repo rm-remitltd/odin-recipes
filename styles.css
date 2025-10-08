@@ -1,0 +1,33 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    font-size: 32px;
+    background-color: lightgray;
+    padding: 32px;
+}
+
+li{
+    background-color: aliceblue;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    width: 400px;
+    margin: 6px;
+}
+
+.hero-image{
+    padding-top: -100px;
+    float:right;
+}
+
+.card{
+    background-color: lightsteelblue;
+    width: 500px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
